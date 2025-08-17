@@ -1,0 +1,24 @@
+{
+ "version": "0.2.0",
+ "configurations": [
+  {
+   "name": "Debug Express (ts-node-dev)",
+   "type": "node",
+   "request": "launch",
+   "runtimeExecutable": "npm",
+   "runtimeArgs": [
+    "run",
+    "dev"
+   ],
+   "skipFiles": [
+    "<node_internals>/**"
+   ],
+   "env": {
+    "NODE_ENV": "development"
+   },
+   "restart": true,
+   "console": "integratedTerminal",
+   "internalConsoleOptions": "neverOpen"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "digit-migrate",
+  "version": "1.0.1",
+  "description": "DigitCave is a lightweight migration and database ORM for SQL databases.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "orm",
+    "sql",
+    "database",
+    "migration",
+    "query-builder",
+    "digit-migrate"
+  ],
+  "author": "Jesse Oyofo Dan-Amuda",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./core": {
+      "import": "./dist/config/migration/Schema.js",
+      "require": "./dist/config/migration/Schema.js",
+      "types": "./dist/config/migration/Schema.d.ts"
+    },
+    "./cli": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./entities/*": {
+      "import": "./dist/entities/*.js",
+      "require": "./dist/entities/*.js",
+      "types": "./dist/entities/*.d.ts"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      "core": [
+        "dist/config/migration/Schema.d.ts"
+      ],
+      "cli": [
+        "dist/index.d.ts"
+      ],
+      "entities/*": [
+        "dist/entities/*.d.ts"
+      ]
+    }
+  }
+}
